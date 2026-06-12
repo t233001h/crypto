@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(g++ -o random_generator random_generator.cpp -O2 -std=c++11 -lm > output.tmp 2>&1)",
+      "Bash(random_generator > output.tmp 2>&1)",
+      "Bash(./random_generator > output.tmp 2>&1)",
+      "Bash(wc:*)",
+      "Bash(organize_project.bat > output.tmp 2>&1)",
+      "Bash(pip install:*)",
+      "Bash(del:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
